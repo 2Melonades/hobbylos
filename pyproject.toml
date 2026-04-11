@@ -1,0 +1,19 @@
+[project]
+name = "hobbyist"
+version = "0.1.0"
+description = "A website for aggregated job listings"
+authors = [
+    {name = "Blossom Anukposi"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "uvicorn (>=0.44.0,<0.45.0)",
+    "fastapi (>=0.135.3,<0.136.0)",
+    "sqlalchemy (>=2.0.49,<3.0.0)",
+    "cython (>=3.2.4,<4.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
